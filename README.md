@@ -34,13 +34,13 @@
 ---
 ### 📊 42 Stats & Curriculum
 * 🏫 **Campus:** 42 Urduliz Bizkaia (Spain) 🇪🇸
-* 📈 **Common Core Completion:** 36% (Level 4.80 / 21)
+* 📈 **Common Core Completion:** 57% (Level 5.38 / 21)
 
-Progress: [███████░░░░░░░░░░░░░] 36%
+Progress: [████████████░░░░░░░░] 57%
 
 **🚀 Highlights:**
-* ✅ **22** validated projects
-* ⏱️ **970+ hours** of rigorous coursework
+* ✅ **23** validated projects
+* ⏱️ **1200+ hours** of rigorous coursework
 <br>
 
 <details>
