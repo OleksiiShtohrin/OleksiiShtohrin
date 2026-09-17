@@ -64,7 +64,7 @@ Progress: [███████░░░░░░░░░░░░░] 36%
 | **[Call Me Maybe](https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.3/Call-Me-Maybe)** | `Python` | LLM-based function calling system using constrained decoding to translate natural language into structured JSON outputs. |
 | **[Pac-Man](https://github.com/aurelienog/pacman)** | `Python` | Recreated the classic Pac-Man arcade game with a modern modular architecture and clean project structure. |
 | **[NetPractice](https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.4/NetPractice)** | `Network` | Solved complex networking routing cases, subnetting, TCP/IP addressing, and gateway configurations. |
-| **[RAG against the machine](https://github.com/OleksiiShtohrin/RAG_AgainstTheMachine)** | `In Progress` | Building a Retrieval-Augmented Generation (RAG) system incorporating vector databases and LLM pipelines. |
+| **[RAG against the machine](https://github.com/OleksiiShtohrin/RAG_AgainstTheMachine)** | `Python` | Building a Retrieval-Augmented Generation (RAG) system incorporating vector databases and LLM pipelines. |
 
 #### 🏆 Exams & Ranks Validated
 *   **Exam Rank 02** (Validated: March 17, 2026)
