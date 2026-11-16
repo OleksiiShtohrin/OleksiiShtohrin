@@ -149,4 +149,7 @@ Progress: [████████████░░░░░░░░] 57%
   </tr>
 </table>
 
-# 👉  **[TAP-Demo](https://oleksiishtohrin.github.io/tap-demo/)**
+# 👉  **[TAP web-Demo](https://oleksiishtohrin.github.io/tap-demo/)**
+
+### The Answer Protocol (TAP) | Go (Golang), Sockets TCP, Concurrencia, HTML5/CSS3/JS, SSE
+Un juego de rol multijugador MUD en tiempo real sobre sockets TCP en Go bajo el protocolo RFC 42TAP; desacoplamiento de responsabilidades mediante contratos de datos estrictos en JSON entre clientes GUI, CLI y el motor del servidor.
