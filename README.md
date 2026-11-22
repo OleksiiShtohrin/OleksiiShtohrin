@@ -2,7 +2,7 @@
 <table width="100%">
   <tr>
     <td >
-      <img src="img/top.png" width="1200" align="center"/>
+      <img src="img/top.webp" width="1200" align="center"/>
     </td>
     <td>
       <strong>⚡ Web & Game Designer | 3D Artist | Software Developer</strong><br>
@@ -34,7 +34,7 @@
 ---
 ### 📊 42 Stats & Curriculum
 * 🏫 **Campus:** 42 Urduliz Bizkaia (Spain) 🇪🇸
-* 📈 **Common Core Completion:** 57% (Level 5.38 / 21)
+* 📈 **Common Core Completion:** 57% (Level 6.53 / 21)
 
 Progress: [████████████░░░░░░░░] 57%
 
@@ -65,6 +65,8 @@ Progress: [████████████░░░░░░░░] 57%
 | **[Pac-Man](https://github.com/aurelienog/pacman)** | `Python` | Recreated the classic Pac-Man arcade game with a modern modular architecture and clean project structure. |
 | **[NetPractice](https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.4/NetPractice)** | `Network` | Solved complex networking routing cases, subnetting, TCP/IP addressing, and gateway configurations. |
 | **[RAG against the machine](https://github.com/OleksiiShtohrin/RAG_AgainstTheMachine)** | `Python` | Building a Retrieval-Augmented Generation (RAG) system incorporating vector databases and LLM pipelines. |
+| **[Inception](https://github.com/OleksiiShtohrin/Inception)** | `Docker` | Network & system administration, set up a complete infrastructure using Docker Compose, creating and managing multiple containerized services including NGINX with SSL/TLS, WordPress with php-fpm, and MariaDB. |
+| **[TAP The answer protocol](https://github.com/aurelienog/the-answer-protocol)** | `Go (Golang), HTML, CSS, JS` | Network & system administration, Graphics, Group & interpersonal, Sockets TCP, Concurrencia, SSE. |
 
 #### 🏆 Exams & Ranks Validated
 *   **Exam Rank 02** (Validated: March 17, 2026)
@@ -128,26 +130,49 @@ Progress: [████████████░░░░░░░░] 57%
   <tr>
     <td align="center">
       <a href="https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.2/A-Maze-ing">
-        <img src="img/Amazeing.png" width="100%" alt="A-Maze-ing"/>
+        <img src="img/Amazeing.webp" width="100%" alt="A-Maze-ing"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.3/Fly-in">
-        <img src="img/Fly-in.png" width="100%" alt="Fly-in"/>
+        <img src="img/Fly-in.webp" width="100%" alt="Fly-in"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/OleksiiShtohrin/Cadet-at-42Cursus-Urduliz/tree/main/M.3/Codexion">
-        <img src="img/Codexion.png" width="100%" alt="Codexion"/>
+        <img src="img/Codexion.webp" width="100%" alt="Codexion"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/aurelienog/pacman">
-        <img src="img/Pac-man.png" width="100%" alt="Pac-man"/>
+        <img src="img/Pac-man.webp" width="100%" alt="Pac-man"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/OleksiiShtohrin/RAG_AgainstTheMachine">
+        <img src="img/RAG.webp" width="100%" alt="RAG Against The Machine"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/OleksiiShtohrin/Inception">
+        <img src="img/Inception.webp" width="100%" alt="Inception"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/aurelienog/the-answer-protocol">
+        <img src="img/TAP.webp" width="100%" alt="The answer protocol"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/OleksiiShtohrin">
+        <img src="img/Treenity.webp" width="100%" alt="Treenity"/>
       </a>
     </td>
   </tr>
 </table>
+---
 
 # 👉  **[TAP web-Demo](https://oleksiishtohrin.github.io/tap-demo/)**
 
