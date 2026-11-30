@@ -34,13 +34,13 @@
 ---
 ### 📊 42 Stats & Curriculum
 * 🏫 **Campus:** 42 Urduliz Bizkaia (Spain) 🇪🇸
-* 📈 **Common Core Completion:** 57% (Level 6.53 / 21)
+* 📈 **Common Core Completion:** 60% (Level 7.72 / 21)
 
-Progress: [████████████░░░░░░░░] 57%
+Progress: [████████████░░░░░░░░] 60%
 
 **🚀 Highlights:**
-* ✅ **23** validated projects
-* ⏱️ **1200+ hours** of rigorous coursework
+* ✅ **25** validated projects
+* ⏱️ **1500+ hours** of rigorous coursework
 <br>
 
 <details>
@@ -93,6 +93,7 @@ Progress: [████████████░░░░░░░░] 57%
     <td align="center" valign="top">
       <img src="https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&amp;logo=c&amp;logoColor=white" /><br />
       <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&amp;logo=python&amp;logoColor=ffdd54" />
+      <img src="https://img.shields.io/badge/-Go-3776AB?logo=go&logoColor=white" />
     </td>
     <td align="center" valign="top">
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" />
@@ -115,6 +116,7 @@ Progress: [████████████░░░░░░░░] 57%
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" /><br />
       <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&amp;logo=git&amp;logoColor=white" /><br />
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" />
+      <img src="https://img.shields.io/badge/-Docker-3776AB?logo=docker&logoColor=white" />
     </td>
   </tr>
 </table>
